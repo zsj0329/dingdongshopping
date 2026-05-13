@@ -1,0 +1,19 @@
+server:
+  port: 8089 # 给 AI 服务分配一个端口
+
+spring:
+  application:
+    name: ai-service
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 192.168.100.128:8848 # 你的 Nacos 地址
+
+# 注意：这里改成了 langchain4j 的配置前缀，之前是 spring.ai
+langchain4j:
+  open-ai:
+    chat-model:
+      api-key: "sk-fcea9127ccbd45a6a232df4fcbd1691f"
+      base-url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+      model-name: "qwen-plus"
+      temperature: 0.7

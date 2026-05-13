@@ -1,0 +1,4 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+  com.dingdong.common.config.MyBatisConfig,\
+  com.dingdong.common.config.JsonConfig,\
+  com.dingdong.common.config.MvcConfig

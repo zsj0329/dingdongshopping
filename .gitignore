@@ -1,0 +1,10 @@
+# Project exclude paths
+#/cart-service/target/
+#/dingdong-api/target/
+#/dingdong-common/target/
+#/dingdong-gateway/target/
+#/dingdong-service/target/
+#/item-service/target/
+#/pay-service/target/
+#/trade-service/target/
+#/user-service/target/

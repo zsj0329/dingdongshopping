@@ -1,0 +1,26 @@
+server:
+  port: 8088
+
+dd:
+  db:
+    database: dd-item
+  swagger:
+    title: "叮咚商城商品接口文档"
+    desc: "叮咚商城商品接口文档"
+    package: "com.dingdong.item.controller"
+
+
+
+feign:
+  okhttp:
+    enabled: true
+
+
+
+
+
+
+
+
+
+

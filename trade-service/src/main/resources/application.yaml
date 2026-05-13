@@ -1,0 +1,15 @@
+server:
+  port: 8085
+
+dd:
+  db:
+    database: dd-trade
+  swagger:
+    title: "叮咚商城交易服务接口文档"
+    desc: "叮咚商城交易服务接口文档"
+    package: "com.dingdong.trade.controller"
+
+
+feign:
+  okhttp:
+    enabled: true

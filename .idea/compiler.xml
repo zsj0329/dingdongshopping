@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="cart-service" />
+        <module name="pay-service" />
+        <module name="trade-service" />
+        <module name="dingdong-api" />
+        <module name="item-service" />
+        <module name="user-service" />
+        <module name="dingdong-gateway" />
+        <module name="ai-service" />
+        <module name="dingdong-common" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel target="21">
+      <module name="hm-api" target="21" />
+      <module name="hm-common" target="21" />
+      <module name="hm-service" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="ai-service" options="-parameters" />
+      <module name="cart-service" options="-parameters" />
+      <module name="dingdong-api" options="-parameters" />
+      <module name="dingdong-common" options="-parameters" />
+      <module name="dingdong-gateway" options="-parameters" />
+      <module name="hm-api" options="-parameters" />
+      <module name="hm-common" options="-parameters" />
+      <module name="hm-service" options="" />
+      <module name="item-service" options="-parameters" />
+      <module name="pay-service" options="-parameters" />
+      <module name="trade-service" options="-parameters" />
+      <module name="user-service" options="-parameters" />
+    </option>
+  </component>
+</project>
